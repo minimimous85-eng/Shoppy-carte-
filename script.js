@@ -31,7 +31,7 @@ $('grid').innerHTML=CAT.map(function(c,i){
   return '<article class="p reveal tier-'+c.t+'" style="transition-delay:'+(i*20)+'ms">'
   +'<div class="vis"><div class="art"></div><span class="wm">'+c.w+'</span>'
   +(c.tag?'<span class="tag">'+c.tag+'</span>':'')
-  +'<span class="val">'+euro(c.old).replace(',00','')+'</span></div>'
+  +'<span class="val">'+(c.w==='PS+'?(c.id==='plus3'?'3 mois':'12 mois'):euro(c.old).replace(',00',''))+'</span></div>'
   +'<h3>'+c.n+'</h3>'
   +'<div class="row"><div class="price">'+euro(c.p)+'<small>'+euro(c.old)+'</small></div>'
   +'<button class="add" data-add="'+c.id+'" aria-label="Ajouter">+</button></div></article>';
