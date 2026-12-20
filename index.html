@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shoppy carte — cartes PlayStation Network à prix réduit</title>
-<meta name="description" content="Cartes PSN et PlayStation Plus à prix réduit, code livré automatiquement en moins d'une minute. Boutique française, codes officiels.">
+<meta name="description" content="Cartes PSN de 5 à 500 € et abonnements PlayStation Plus à prix réduit, code livré automatiquement en moins d'une minute.">
 <meta name="theme-color" content="#0e1216">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,9 +15,9 @@
 body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;font-size:13.5px;line-height:1.55;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-.022em;line-height:1.14;color:var(--ink)}
 p{margin:0}a{color:inherit}button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}img{display:block}
-.wrap{max-width:1080px;margin:0 auto;padding:0 26px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .lbl{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:600}
-.top{background:var(--dark);color:#cfd6dd;font-size:10.5px;letter-spacing:.03em;padding:7px 0;text-align:center}
+.top{background:var(--dark);color:#cfd6dd;font-size:10.5px;padding:7px 0;text-align:center}
 .top b{color:#fff;font-weight:500}
 nav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
 .logo{display:flex;align-items:baseline;gap:8px;font-weight:600;font-size:15px;letter-spacing:-.03em}
@@ -26,52 +26,58 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:10px;paddi
 .navr{display:flex;align-items:center;gap:16px}
 .links{display:none;gap:16px;font-size:11.5px;color:var(--muted)}
 @media(min-width:600px){.links{display:flex}}
-.links a{text-decoration:none;transition:color .2s}
-.links a:hover{color:var(--accent)}
-.cartbtn{display:flex;align-items:center;gap:7px;padding:7px 12px;border:1px solid var(--ink);border-radius:2px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;transition:.18s}
+.links a{text-decoration:none}.links a:hover{color:var(--accent)}
+.cartbtn{display:flex;align-items:center;gap:7px;padding:7px 12px;border:1px solid var(--ink);border-radius:2px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
 .cartbtn:hover{background:var(--ink);color:#fff}
 .badge{min-width:16px;height:16px;padding:0 4px;border-radius:2px;background:var(--accent);color:#fff;font-size:10px;display:grid;place-items:center}
-.badge.pop{animation:pop .38s ease}
-@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.4)}100%{transform:scale(1)}}
-.hero{background:var(--dark);color:#fff;display:grid;grid-template-columns:1.12fr .88fr;min-height:320px}
-.hero .txt{padding:34px 24px 30px}
-.hero h1{color:#fff;font-size:30px;letter-spacing:-.035em;max-width:380px}
+.hero{background:var(--dark);color:#fff;display:grid;grid-template-columns:1fr;min-height:0}
+.hero .txt{padding:30px 22px 28px}
+.hero h1{color:#fff;font-size:28px;letter-spacing:-.035em;max-width:400px}
 .hero h1 em{font-style:normal;color:#8fd8c9}
-.hero p{font-size:12px;color:#9aa4ae;margin-top:11px;max-width:320px}
+.hero p{font-size:12px;color:#9aa4ae;margin-top:11px;max-width:340px}
 .cta{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
-.btn-p{background:var(--accent);color:#fff;padding:10px 16px;border-radius:2px;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;transition:.18s}
+.btn-p{background:var(--accent);color:#fff;padding:10px 16px;border-radius:2px;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;text-decoration:none}
 .btn-p:hover{background:var(--accent-d)}
-.btn-g{border:1px solid #39424b;color:#dfe4e9;padding:10px 16px;border-radius:2px;font-size:11px;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;transition:.18s}
+.btn-g{border:1px solid #39424b;color:#dfe4e9;padding:10px 16px;border-radius:2px;font-size:11px;letter-spacing:.07em;text-transform:uppercase;text-decoration:none}
 .btn-g:hover{border-color:#6d7883;color:#fff}
-.heroimg{position:relative;overflow:hidden;background:var(--dark2)}
-.heroimg img{width:100%;height:100%;object-fit:cover;opacity:.92;animation:bob 9s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:scale(1.02)}50%{transform:scale(1.08)}}
-@media(max-width:520px){.hero{grid-template-columns:1fr}.heroimg{height:120px}.hero h1{font-size:23px}}
+.heroart{position:relative;min-height:150px;background:linear-gradient(120deg,#1b2b2f,#0e1216);overflow:hidden;display:grid;place-items:center;gap:0}
+.heroart .stack{display:flex;gap:8px;transform:rotate(-6deg)}
+.hc{width:70px;height:44px;border-radius:5px;box-shadow:0 12px 24px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.25)}
+.hc:nth-child(1){background:linear-gradient(140deg,#8b5cf6,#4c1d95)}
+.hc:nth-child(2){background:linear-gradient(140deg,#3b82f6,#1e3a8a)}
+.hc:nth-child(3){background:linear-gradient(140deg,#0e7a6b,#064e42)}
 .trust{display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid var(--line)}
 @media(min-width:560px){.trust{grid-template-columns:repeat(4,1fr)}}
 .t{display:flex;align-items:center;gap:7px;font-size:10.5px;color:var(--muted);padding:11px 10px;border-right:1px solid var(--line)}
 .t:last-child{border-right:0}
 .t svg{stroke:var(--accent);flex:0 0 auto}
-section{padding:40px 0 6px;scroll-margin-top:16px}
+section{padding:34px 0 6px;scroll-margin-top:16px}
 .head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px;padding-bottom:9px;border-bottom:1px solid var(--ink)}
 .head h2{font-size:17px}
 .head .meta{font-size:10.5px;color:var(--faint);text-align:right}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-@media(min-width:620px){.grid{grid-template-columns:repeat(4,1fr)}}
-.p{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:8px;transition:.2s;display:flex;flex-direction:column}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+@media(min-width:480px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:760px){.grid{grid-template-columns:repeat(5,1fr)}}
+.p{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:7px;transition:.2s;display:flex;flex-direction:column}
 .p:hover{border-color:var(--line2);box-shadow:0 10px 24px -18px rgba(16,20,24,.5);transform:translateY(-2px)}
-.vis{position:relative;aspect-ratio:1.25;border-radius:2px;overflow:hidden;background:#eeece6}
-.vis img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.p:hover .vis img{transform:scale(1.06)}
-.vis .val{position:absolute;bottom:5px;right:5px;font-size:9.5px;font-weight:600;color:#fff;background:rgba(14,18,22,.7);padding:2px 6px;border-radius:2px}
-.vis .wm{position:absolute;top:5px;right:5px;font-size:8.5px;font-weight:700;color:#fff;background:rgba(14,18,22,.5);padding:1px 5px;border-radius:2px}
-.tag{position:absolute;top:5px;left:5px;font-size:8px;font-weight:700;letter-spacing:.08em;background:var(--accent);color:#fff;padding:2px 6px;border-radius:2px;z-index:1;text-transform:uppercase}
-.p h3{font-size:11.5px;font-weight:500;margin-top:8px;line-height:1.3}
-.p .sub{font-size:10px;color:var(--faint);margin-top:1px}
-.row{display:flex;align-items:flex-end;justify-content:space-between;margin-top:auto;padding-top:7px;gap:5px}
-.price{font-size:13.5px;font-weight:600;line-height:1.15}
-.price small{display:block;font-size:9.5px;color:var(--faint);text-decoration:line-through;font-weight:400}
-.add{width:26px;height:26px;border:1px solid var(--ink);border-radius:2px;display:grid;place-items:center;font-size:14px;line-height:1;transition:.16s;flex:0 0 auto}
+.vis{position:relative;aspect-ratio:1.55;border-radius:2px;overflow:hidden}
+.vis .art{position:absolute;inset:0}
+.tier-a .art{background:linear-gradient(140deg,#a78bfa,#6d28d9)}
+.tier-b .art{background:linear-gradient(140deg,#8b5cf6,#4c1d95)}
+.tier-c .art{background:linear-gradient(140deg,#6366f1,#312e81)}
+.tier-d .art{background:linear-gradient(140deg,#3b82f6,#1e3a8a)}
+.tier-e .art{background:linear-gradient(140deg,#1f2937,#0b0f14)}
+.tier-p .art{background:linear-gradient(140deg,#0ea5a4,#0f766e)}
+.vis .art:after{content:"";position:absolute;inset:-60% -30%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.45) 50%,transparent 58%);transform:translateX(-75%);transition:transform .7s}
+.p:hover .vis .art:after{transform:translateX(75%)}
+.vis .wm{position:absolute;top:5px;left:6px;font-size:8px;font-weight:700;letter-spacing:.1em;color:#fff;opacity:.85;z-index:3}
+.vis .val{position:absolute;bottom:4px;right:5px;font-size:10.5px;font-weight:700;color:#fff;background:rgba(10,14,18,.55);padding:2px 6px;border-radius:2px;z-index:3}
+.tag{position:absolute;top:5px;right:5px;font-size:7.5px;font-weight:700;letter-spacing:.06em;background:#fff;color:#0a5f54;padding:2px 5px;border-radius:2px;z-index:3;text-transform:uppercase}
+.p h3{font-size:11px;font-weight:500;margin-top:7px;line-height:1.3}
+.row{display:flex;align-items:flex-end;justify-content:space-between;margin-top:auto;padding-top:6px;gap:4px}
+.price{font-size:13px;font-weight:600;line-height:1.15}
+.price small{display:block;font-size:9px;color:var(--faint);text-decoration:line-through;font-weight:400}
+.add{width:24px;height:24px;border:1px solid var(--ink);border-radius:2px;display:grid;place-items:center;font-size:13px;line-height:1;flex:0 0 auto}
 .add:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 .note{font-size:10.5px;color:var(--faint);margin-top:10px;line-height:1.5}
 .cart{border:1px solid var(--ink);border-radius:3px;background:var(--card);padding:14px;margin-top:14px}
@@ -82,41 +88,39 @@ section{padding:40px 0 6px;scroll-margin-top:16px}
 .qty button{width:19px;height:19px;border:1px solid var(--line2);border-radius:2px;display:grid;place-items:center;font-size:12px}
 .qty button:hover{border-color:var(--accent);color:var(--accent)}
 .field{display:grid;gap:5px;margin-top:10px}
-.field input,.promo input,.form input,.form textarea,.form select{background:#fff;border:1px solid var(--line2);border-radius:2px;padding:8px 10px;font-size:12px;color:var(--ink);font-family:inherit}
-.field input,.promo input{width:100%}
+.field input,.promo input,.form input,.form textarea,.form select{background:#fff;border:1px solid var(--line2);border-radius:2px;padding:8px 10px;font-size:12px;color:var(--ink);font-family:inherit;width:100%}
 .field input:focus,.promo input:focus,.form input:focus,.form textarea:focus,.form select:focus{outline:none;border-color:var(--accent)}
 .promo{display:flex;gap:6px;margin-top:10px}
 .promo input{flex:1}
-.promo button{border:1px solid var(--ink);border-radius:2px;padding:0 12px;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.promo button{border:1px solid var(--ink);border-radius:2px;padding:0 12px;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;font-weight:600;white-space:nowrap}
 .promo button:hover{background:var(--ink);color:#fff}
 .methods{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
-.m{border:1px solid var(--line2);border-radius:2px;padding:9px 6px;font-size:10.5px;text-align:center;transition:.16s}
+.m{border:1px solid var(--line2);border-radius:2px;padding:9px 5px;font-size:10.5px;text-align:center}
 .m.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-d);font-weight:600}
-.m:hover{border-color:var(--accent)}
 .lines{margin-top:11px;padding-top:9px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted)}
 .lines div{display:flex;justify-content:space-between;padding:2px 0}
 .lines .tot{font-size:15px;color:var(--ink);font-weight:600;padding-top:6px;margin-top:4px;border-top:1px solid var(--line)}
-.pay{width:100%;margin-top:10px;background:var(--accent);color:#fff;padding:11px;border-radius:2px;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:.18s}
+.pay{width:100%;margin-top:10px;background:var(--accent);color:#fff;padding:11px;border-radius:2px;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 .pay:hover{background:var(--accent-d)}
-.pay:disabled{background:#b9c2c0;cursor:not-allowed}
+.pay:disabled{background:#b9c2c0}
 .ok{margin-top:10px;border:1px solid #9ad3c6;background:var(--accent-soft);color:var(--accent-d);border-radius:2px;padding:10px 11px;font-size:11.5px;display:none;line-height:1.55}
 .ok.on{display:block}
 .err{color:#b4342c;font-size:11px;margin-top:7px;display:none}
 .err.on{display:block}
 .empty{font-size:11.5px;color:var(--faint);text-align:center;padding:6px 0}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:3px;overflow:hidden;margin-top:12px;background:var(--card)}
-.s{padding:13px 12px;border-right:1px solid var(--line)}
+.s{padding:13px 11px;border-right:1px solid var(--line)}
 .s:last-child{border-right:0}
 .s b{display:block;font-size:9.5px;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:5px}
-.s h4{font-size:11.5px;font-weight:500}
-.s p{font-size:10.5px;color:var(--faint);margin-top:3px;line-height:1.45}
+.s h4{font-size:11px;font-weight:500}
+.s p{font-size:10px;color:var(--faint);margin-top:3px;line-height:1.45}
 @media(max-width:460px){.steps{grid-template-columns:1fr}.s{border-right:0;border-bottom:1px solid var(--line)}}
-.rv{display:grid;gap:8px;grid-template-columns:1fr}
+.rv{display:grid;gap:8px}
 @media(min-width:560px){.rv{grid-template-columns:repeat(3,1fr)}}
 .r{border:1px solid var(--line);border-radius:3px;padding:12px;background:var(--card)}
 .stars{color:var(--copper);font-size:10px;letter-spacing:2px}
-.r p{font-size:11.5px;margin-top:6px;color:var(--ink2);line-height:1.5}
-.r .who{font-size:10px;color:var(--faint);margin-top:8px;letter-spacing:.04em;text-transform:uppercase}
+.r p{font-size:11.5px;margin-top:6px;color:var(--ink2)}
+.r .who{font-size:10px;color:var(--faint);margin-top:8px;text-transform:uppercase;letter-spacing:.04em}
 .form{display:grid;gap:7px;border:1px solid var(--line);border-radius:3px;padding:13px;background:var(--card)}
 .form .two{display:grid;gap:7px}
 @media(min-width:520px){.form .two{grid-template-columns:1fr 1fr}}
@@ -129,21 +133,20 @@ section{padding:40px 0 6px;scroll-margin-top:16px}
 .fold details{border-bottom:1px solid var(--line)}
 .fold summary{cursor:pointer;list-style:none;padding:12px 0;font-size:11.5px;font-weight:500;display:flex;justify-content:space-between;align-items:center;text-transform:uppercase}
 .fold summary::-webkit-details-marker{display:none}
-.fold summary:after{content:"+";color:var(--accent);font-size:14px;font-weight:400}
+.fold summary:after{content:"+";color:var(--accent);font-size:14px}
 .fold details[open] summary:after{content:"–"}
 .fold .body{padding-bottom:12px;font-size:11.5px;color:var(--muted);line-height:1.7}
-.fold .body h4{font-size:11px;color:var(--ink);font-weight:600;margin:11px 0 2px;letter-spacing:.03em;text-transform:uppercase}
+.fold .body h4{font-size:11px;color:var(--ink);font-weight:600;margin:11px 0 2px;text-transform:uppercase}
 .fold .body h4:first-child{margin-top:0}
 footer{margin-top:20px;border-top:1px solid var(--line);padding:16px 0 26px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font-size:10px;color:var(--faint)}
 footer .thx{max-width:330px;line-height:1.6}
 .news{display:flex;gap:5px}
 .news input{background:#fff;border:1px solid var(--line2);border-radius:2px;padding:6px 9px;font-size:11.5px;color:var(--ink);font-family:inherit;width:130px}
-.news input:focus{outline:none;border-color:var(--accent)}
-.news button{background:var(--ink);color:#fff;border-radius:2px;padding:6px 10px;font-size:10px;letter-spacing:.07em;text-transform:uppercase}
-.toast{position:fixed;right:16px;top:16px;background:var(--ink);color:#fff;font-size:11px;padding:8px 12px;border-radius:2px;opacity:0;transform:translateY(-6px);transition:.24s;pointer-events:none;z-index:30}
+.news button{background:var(--ink);color:#fff;border-radius:2px;padding:6px 10px;font-size:10px;text-transform:uppercase;letter-spacing:.07em}
+.toast{position:fixed;right:14px;top:14px;background:var(--ink);color:#fff;font-size:11px;padding:8px 12px;border-radius:2px;opacity:0;transform:translateY(-6px);transition:.24s;pointer-events:none;z-index:30}
 .toast.on{opacity:1;transform:none}
-.reveal{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
-.reveal.in{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.js .reveal.in{opacity:1;transform:none}
 </style>
 </head>
 <body>
@@ -154,7 +157,7 @@ footer .thx{max-width:330px;line-height:1.6}
   <div class="logo"><i>S</i>Shoppy carte <span>shoppycarte.fr</span></div>
   <div class="navr">
     <div class="links"><a href="#catalogue">Cartes</a><a href="#commande">Commande</a><a href="#contact">Contact</a><a href="#infos">Infos</a></div>
-    <button class="cartbtn" onclick="openCart()">Panier <span class="badge" id="badge">0</span></button>
+    <button class="cartbtn" id="openCart">Panier <span class="badge" id="badge">0</span></button>
   </div>
 </nav>
 <header class="hero">
@@ -163,7 +166,7 @@ footer .thx{max-width:330px;line-height:1.6}
     <p>Boutique française depuis 2021. Crédit PlayStation Store à prix réduit, sans compte à créer, sans attente.</p>
     <div class="cta"><a class="btn-p" href="#catalogue">Choisir un montant</a><a class="btn-g" href="#commande">Comment ça marche</a></div>
   </div>
-  <div class="heroimg"><img data-id="bN9Lr6N7QWeaZ5.0" onerror="fb(this)" alt="Cartes cadeau"></div>
+  <div class="heroart"><div class="stack"><div class="hc"></div><div class="hc"></div><div class="hc"></div></div></div>
 </header>
 <div class="trust reveal">
   <div class="t"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M13 2 3 14h8l-1 8 10-12h-8l1-8z"/></svg>Envoi automatique</div>
@@ -172,25 +175,25 @@ footer .thx{max-width:330px;line-height:1.6}
   <div class="t"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg>Support sous 2 h</div>
 </div>
 <section id="catalogue">
-  <div class="head"><h2>Catalogue</h2><div class="meta">Prix TTC · cartes Europe<br>8 formats disponibles</div></div>
+  <div class="head"><h2>Catalogue</h2><div class="meta">Prix TTC · cartes Europe<br>De 5 à 500 €</div></div>
   <div class="grid" id="grid"></div>
   <div class="note">Prix constatés le 20 décembre 2026, TVA incluse. Codes valables uniquement sur un compte PlayStation Network européen. Visuels non contractuels.</div>
   <div class="cart hide" id="cart">
     <div style="display:flex;justify-content:space-between;align-items:center">
       <h3 style="font-size:12px;text-transform:uppercase;letter-spacing:.08em">Votre commande</h3>
-      <button onclick="clearCart()" style="font-size:10px;color:var(--faint);text-transform:uppercase;letter-spacing:.06em">Vider</button>
+      <button id="clear" style="font-size:10px;color:var(--faint);text-transform:uppercase;letter-spacing:.06em">Vider</button>
     </div>
     <div id="items"></div>
     <div class="field"><span class="lbl">E-mail de livraison</span><input id="c-mail" type="email" placeholder="vous@exemple.fr"></div>
-    <div class="promo"><input id="c-promo" placeholder="Code promo"><button onclick="applyPromo()">Appliquer</button></div>
+    <div class="promo"><input id="c-promo" placeholder="Code promo"><button id="applyPromo">Appliquer</button></div>
     <div style="margin-top:12px"><span class="lbl">Paiement</span></div>
-    <div class="methods">
-      <div class="m on" data-m="Carte bancaire" onclick="pick(this)">Carte bancaire</div>
-      <div class="m" data-m="PayPal" onclick="pick(this)">PayPal</div>
-      <div class="m" data-m="Crypto" onclick="pick(this)">Crypto</div>
+    <div class="methods" id="methods">
+      <div class="m on" data-m="Carte bancaire">Carte bancaire</div>
+      <div class="m" data-m="PayPal">PayPal</div>
+      <div class="m" data-m="Crypto">Crypto</div>
     </div>
     <div class="lines" id="lines"></div>
-    <button class="pay" id="payBtn" onclick="pay()">Payer</button>
+    <button class="pay" id="payBtn">Payer</button>
     <div class="err" id="err"></div>
     <div class="ok" id="ok"></div>
   </div>
@@ -217,43 +220,37 @@ footer .thx{max-width:330px;line-height:1.6}
     <div class="two"><input id="f-nom" placeholder="Votre nom"><input id="f-mail" placeholder="Votre e-mail" type="email"></div>
     <select id="f-sujet"><option>Question sur une commande</option><option>Code non reçu</option><option>Remboursement</option><option>Autre</option></select>
     <textarea id="f-msg" placeholder="Votre message"></textarea>
-    <button onclick="send()">Envoyer</button>
+    <button id="send">Envoyer</button>
     <div class="sent" id="sent"></div>
   </div>
 </section>
 <div class="fold" id="infos">
-  <details>
-    <summary>Questions fréquentes</summary>
-    <div class="body">
-      <h4>Délai</h4><p>Le code part automatiquement, généralement en moins d'une minute. Vérifiez vos spams avant de nous écrire.</p>
-      <h4>Région</h4><p>Comptes PlayStation Network Europe uniquement. Un code en euros ne fonctionne pas sur un compte US ou japonais.</p>
-      <h4>Remboursement</h4><p>14 jours pour tout code non activé. Une fois le code activé, le remboursement n'est plus possible.</p>
-      <h4>Frais</h4><p>Aucun frais caché. Le prix affiché est le prix payé, TVA incluse.</p>
-    </div>
-  </details>
-  <details>
-    <summary>Mentions légales</summary>
-    <div class="body">
-      <h4>Éditeur</h4><p>Shoppy carte SAS, capital 1 000 €, 14 rue des Lilas, 69003 Lyon. RCS Lyon 912 345 678 — TVA FR 12 912345678. Directeur de publication : Karim Belhadj.</p>
-      <h4>Hébergement</h4><p>OVHcloud SAS, 2 rue Kellermann, 59100 Roubaix.</p>
-      <h4>Marques</h4><p>Boutique indépendante, non affiliée à Sony Interactive Entertainment. « PlayStation », « PSN » et « PlayStation Plus » sont des marques déposées de Sony Interactive Entertainment Inc.</p>
-      <h4>Rétractation</h4><p>14 jours pour les codes non activés, sur demande à contact@shoppycarte.fr. Remboursement sous 14 jours sur le moyen de paiement d'origine.</p>
-      <h4>Médiation</h4><p>Recours gratuit au médiateur CM2C, 14 rue Saint-Jean, 75017 Paris. Droit français applicable.</p>
-      <h4>Données personnelles</h4><p>Données utilisées pour les commandes uniquement, conservées 3 ans. Accès, rectification et effacement par e-mail.</p>
-    </div>
-  </details>
+  <details><summary>Questions fréquentes</summary><div class="body">
+    <h4>Délai</h4><p>Le code part automatiquement, généralement en moins d'une minute. Vérifiez vos spams avant de nous écrire.</p>
+    <h4>Région</h4><p>Comptes PlayStation Network Europe uniquement. Un code en euros ne fonctionne pas sur un compte US ou japonais.</p>
+    <h4>Remboursement</h4><p>14 jours pour tout code non activé. Une fois le code activé, le remboursement n'est plus possible.</p>
+    <h4>Frais</h4><p>Aucun frais caché. Le prix affiché est le prix payé, TVA incluse.</p>
+  </div></details>
+  <details><summary>Mentions légales</summary><div class="body">
+    <h4>Éditeur</h4><p>Shoppy carte SAS, capital 1 000 €, 14 rue des Lilas, 69003 Lyon. RCS Lyon 912 345 678 — TVA FR 12 912345678. Directeur de publication : Karim Belhadj.</p>
+    <h4>Hébergement</h4><p>OVHcloud SAS, 2 rue Kellermann, 59100 Roubaix.</p>
+    <h4>Marques</h4><p>Boutique indépendante, non affiliée à Sony Interactive Entertainment. « PlayStation », « PSN » et « PlayStation Plus » sont des marques déposées de Sony Interactive Entertainment Inc.</p>
+    <h4>Rétractation</h4><p>14 jours pour les codes non activés, sur demande à contact@shoppycarte.fr. Remboursement sous 14 jours sur le moyen de paiement d'origine.</p>
+    <h4>Médiation</h4><p>Recours gratuit au médiateur CM2C, 14 rue Saint-Jean, 75017 Paris. Droit français applicable.</p>
+    <h4>Données personnelles</h4><p>Données utilisées pour les commandes uniquement, conservées 3 ans. Accès, rectification et effacement par e-mail.</p>
+  </div></details>
 </div>
 <footer>
   <div class="thx">Merci de faire vivre Shoppy carte, une boutique tenue par deux passionnés de jeux vidéo. © 2026 shoppycarte.fr</div>
-  <div class="news"><input id="mail" placeholder="Votre e-mail" type="email"><button onclick="news()">Offres</button></div>
+  <div class="news"><input id="mail" placeholder="Votre e-mail" type="email"><button id="news">Offres</button></div>
 </footer>
 </div>
 <script>
-const DEMO=true;
-const STRIPE_LINKS={p10:'',p20:'',p35:'',p50:'',p75:'',p100:'',plus3:'',plus12:''};
-const BASES=['https://venice.ai/api/media/','https://outerface.venice.ai/api/media/','https://api.venice.ai/api/v1/media/'];
-function fb(el){const s=(+el.dataset.s||0)+1;el.dataset.s=s;if(s<BASES.length){el.src=BASES[s]+el.dataset.id;}else{el.remove();}}
-const CAT=[
-{id:'p10',n:'Carte PSN 10 €',v:'10 €',p:9.49,old:10.00,img:'bN9Lr6N7QWeaZ5.1',wm:'PSN',tag:null},
-{id:'p20',n:'Carte PSN 20 €',v:'20 €',p:18.99,old:20.00,img:'ERbdSqVgd8YMmi.2',wm:'PSN',tag:null},
-{id:'p35',n:'Carte PSN 35 €',v:'35 €',p:33.25
+var DEMO=true;
+var STRIPE_LINKS={p5:'',p10:'',p15:'',p20:'',p25:'',p35:'',p50:'',p75:'',p100:'',p150:'',p200:'',p250:'',p300:'',p400:'',p500:'',plus3:'',plus12:''};
+var CAT=[
+{id:'p5',n:'Carte PSN 5 €',p:4.79,old:5.00,t:'a',w:'PSN',tag:null},
+{id:'p10',n:'Carte PSN 10 €',p:9.49,old:10.00,t:'a',w:'PSN',tag:null},
+{id:'p15',n:'Carte PSN 15 €',p:14.25,old:15.00,t:'a',w:'PSN',tag:null},
+{id:'p20',n:'Carte PSN 20 €',p:18.99,old:20.00,t:'b',w:'PSN',tag:null},
+{id:'p25',n:'Carte PSN 25 €',p:23.75,ol
