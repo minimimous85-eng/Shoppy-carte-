@@ -135,3 +135,51 @@ footer .thx{max-width:330px;line-height:1.6}
 .toast.on{opacity:1;transform:none}
 .js .reveal{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
 .js .reveal.in{opacity:1;transform:none}
+/* ===== correctif mobile ===== */
+@media(max-width:640px){
+  body{-webkit-tap-highlight-color:transparent}
+  .wrap{padding:0 16px}
+  section{padding:26px 0 6px}
+  .hero .txt{padding:26px 16px 24px}
+  .hero h1{font-size:24px;max-width:none}
+  .hero p{font-size:12.5px;max-width:none}
+  .heroart{display:none}
+  .cta{gap:8px}
+  .btn-p,.btn-g{padding:12px 18px;font-size:11.5px;flex:1;text-align:center}
+  .cartbtn{min-height:38px;padding:9px 13px}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  .t{padding:10px 8px;font-size:10px;gap:5px}
+  .head{align-items:center}
+  .head .meta{display:none}
+  .head h2{font-size:16px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:8px}
+  .p{padding:8px}
+  .p h3{font-size:11.5px}
+  .price{font-size:14px}
+  .add{width:38px;height:38px;font-size:18px;border-radius:3px}
+  .vis .wm{font-size:9px}
+  .vis .val{font-size:11px;padding:3px 7px}
+  .qty button{width:30px;height:30px;font-size:14px}
+  .ci{font-size:12.5px;padding:9px 0}
+  .field input,.promo input,.form input,.form select,.form textarea{font-size:16px;padding:11px}
+  .promo{gap:8px}
+  .promo button{font-size:11px;padding:0 14px;min-height:46px}
+  .m{min-height:46px;display:grid;place-items:center;font-size:11px;padding:10px 4px}
+  .pay{min-height:48px;font-size:12.5px}
+  .steps{grid-template-columns:1fr}
+  .s{border-right:0;border-bottom:1px solid var(--line);padding:12px}
+  .form .two{grid-template-columns:1fr}
+  .form button{min-height:46px;width:100%;justify-self:stretch;text-align:center}
+  .fold summary{padding:15px 0;font-size:12px}
+  footer{flex-direction:column;align-items:stretch;gap:14px}
+  .news{width:100%}
+  .news input{width:100%;font-size:16px;padding:11px}
+  .news button{min-height:44px;padding:8px 16px;font-size:10.5px}
+  .toast{left:16px;right:16px;top:auto;bottom:16px;text-align:center;transform:translateY(10px);padding:11px 14px}
+  .toast.on{transform:none}
+  .ok,.err{font-size:12px}
+}
+@media(max-width:360px){
+  .grid{grid-template-columns:1fr}
+  .hero h1{font-size:22px}
+}
